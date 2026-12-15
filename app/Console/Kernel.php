@@ -25,7 +25,7 @@ class Kernel extends ConsoleKernel
             Log::info("Fetching API data...");
     
             // ดึงข้อมูลจาก API
-            // $response = Http::get('https://pg-hrm.dms.go.th/sys/meetingRoom/api_noti.php');
+            // $response = Http::get('https:///sys/meetingRoom/api_noti.php');
             $response = Http::withOptions([
                 'verify' => false, // ปิดการตรวจสอบ SSL
             ])->get('API');
